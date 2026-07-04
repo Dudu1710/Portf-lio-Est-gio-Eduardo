@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+
+  body {
+    font-family: Arial, sans-serif;
+  }
+  
+  
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+  }
+  
+  nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+  }
+  
+
+  .sobre {
+    display: flex;
+    padding: 40px;
+    background-color: #f5f5f5;
+  }
+  
+ 
+  .projetos {
+    padding: 40px;
+  }
+  
+  .grid-projeto {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  .card {
+    background-color: #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+  }
+  
+  
+  .rodape {
+    text-align: center;
+    padding: 20px;
+    background-color: #222;
+    color: white;
+  }
+  
+  /* 📱 TABLET E CELULAR */
+  @media (max-width: 768px) {
+  
+    header {
+      flex-direction: column;
+      text-align: center;
+      gap: 10px;
+    }
+  
+    .sobre {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .grid-projetos {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* 📱 CELULAR PEQUENO */
+  @media (max-width: 480px) {
+    .grid-projetos {
+      grid-template-columns: 1fr;
+    }
+  }
+  .card {
+    background-color: #ddd;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+  }
+  
+  /* cards extras escondidos */
+  .extra {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  
+  /* quando ativos */
+  .extra.mostrar {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  /* botão */
+  #btnMais {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background-color: #222;
+    color: white;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  #btnMais:hover {
+    background-color: #444;
+  }

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="Footer.css">
+    <title>Portfólio 1</title>
+  </head>
+  <body>
+    <Header>
+        <h1 class="Titulo">Meu Portfólio</h1>
+        <nav>
+            <a href="Sobre">Sobre</a>
+            <a href="Projeto">Projeto</a>
+            <a href="Contato">Contato</a>
+        </nav>
+    </Header>
+        <main class="ConteudoPrincipal">
+            <p>Portfólio</p>
+            <section id="sobre" class="sobre">
+                <div class="sobre-texto">
+                  <h2>Sobre Mim</h2>
+                  <p>Sou um desenvolvedor em aprendizado, criando projetos web com HTML, CSS e JavaScript.</p>
+                </div>
+          
+                <div class="sobre-imagem">
+                  <div class="box-img">Foto</div>
+                </div>
+              </section>
+          
+              <!-- PROJETOS -->
+              <section id="projetos" class="projetos">
+                <h2>Projetos</h2>
+          
+                <div class="grid-projetos">
+                  <div class="card">Projeto 1</div>
+                  <div class="card">Projeto 2</div>
+                  <div class="card">Projeto 3</div>
+                  <div class="card extra">Projeto 4</div>
+                  <div class="card extra">Projeto 5</div>
+                  <div class="card extra">Projeto 6</div>
+                </div>
+                    <button id="btnMais">Ver mais projetos</button>
+              </section>
+          
+        </main>
+            <footer class="rodape">
+                <p>&copy;2026 Eniac.Todos os direitos reservados</p>
+            </footer>
+            <script>
+                const btn = document.getElementById("btnMais");
+                const extras = document.querySelectorAll(".extra");
+                
+                btn.addEventListener("click", () => {
+                  extras.forEach(card => {
+                    card.classList.toggle("mostrar");
+                  });
+                
+                  // troca o texto do botão
+                  if (btn.textContent === "Ver mais projetos") {
+                    btn.textContent = "Ver menos projetos";
+                  } else {
+                    btn.textContent = "Ver mais projetos";
+                  }
+                });
+                </script>
+  </body>
+</html>
